@@ -19,5 +19,10 @@
   "editor.formatOnSaveMode": "file",
   "editor.codeActionsOnSave": {
     "source.fixAll.oxc": "explicit"
+  },
+  "chat.agent.sandbox.fileSystem.userConfiguredPaths": {
+    "readonlyPaths": [
+      "${HOME}/.local/share/vite-plus"
+    ]
   }
 }
