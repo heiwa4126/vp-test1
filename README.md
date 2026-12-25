@@ -1,10 +1,10 @@
 # vp-test1
 
-Vite+ のテスト。フレームワークなしの SPA。
+Vite+のサンプル。フレームワークなしの SPA。
 
-VSCode の Copilot(新ハーネス)の sandbox で`vp`が動くような設定が追加してある。
+のはずが VSCode Copilot (新ハーネス)の sandbox の実験になってしまったもの。`vp`が動くような例外設定が
 [.vscode/settings.json](.vscode/settings.json)
-参照。
+に追加してある。
 
 ## 実行
 
@@ -17,7 +17,7 @@ vp build && vp preview
 ## Copilot Sandbox まわりのメモ
 
 `chat.agent.sandbox.fileSystem.userConfiguredPaths`
-で指定したパス以下で、PATH環境変数にあるものが追加されるしくみらしい。
+で指定したパス以下で、PATH 環境変数にあるものが追加されるしくみらしい。
 
 確認はスラッシュコマンド
 `/sandbox policy`
