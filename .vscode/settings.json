@@ -21,8 +21,6 @@
     "source.fixAll.oxc": "explicit"
   },
   "chat.agent.sandbox.fileSystem.userConfiguredPaths": {
-    "readonlyPaths": [
-      "${HOME}/.local/share/vite-plus"
-    ]
+    "readonlyPaths": ["${HOME}/.local/share/vite-plus"]
   }
 }
